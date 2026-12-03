@@ -1,4 +1,4 @@
 # hosts
-Bash script that verifies the validity of entries in `/etc/hosts`.
+Collection of scripts for verifying HOSTNAME-IP pairs
 
 University assignment.
